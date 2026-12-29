@@ -20,6 +20,8 @@ The system automatically identifies dry and sufficiently moist conditions based 
 
 This project demonstrates the integration of embedded systems, IoT communication, data processing and real-time dashboard visualization.
 
+**Wokwi link: https://wokwi.com/projects/484774302220982273**
+
 ## 🎯 Project Objectives
 
 - Develop an IoT-based plant monitoring system using ESP32.
